@@ -60,7 +60,7 @@ Streamlit Dashboard — 6 pages, OLA brand theme
 | Decision | Rationale |
 |---|---|
 | VADER over BERT | Lexicon-based, explainable, no training data required. Upgrade not warranted by validation evidence. |
-| Rule-based over LDA | Quantifying known operational failures, not discovering unknown topics. 99.2% accuracy confirmed. |
+| Rule-based over LDA | Quantifying known operational failures, not discovering unknown topics.  |
 | Multi-label classification | Real complaints span multiple categories. Single-label would discard analytical signal. |
 | Star rating as primary health metric | More reliable than VADER for absolute negative sentiment due to factual complaint language patterns in Indian English reviews. |
 

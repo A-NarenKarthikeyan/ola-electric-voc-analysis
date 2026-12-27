@@ -24,8 +24,8 @@ This project uses real scraped customer data to answer one business question:
 An end-to-end data analytics project covering:
 
 - **Data collection** via Google Play Store scraping (`google-play-scraper`)
-- **NLP sentiment analysis** using VADER (validated at 82.2% agreement with star ratings)
-- **Multi-label complaint classification** with 99.2% manual validation accuracy
+- **NLP sentiment analysis** using VADER 
+- **Multi-label complaint classification** 
 - **Statistical testing** — Kruskal-Wallis, Mann-Whitney U, Spearman correlation
 - **Interactive dashboard** built with Streamlit and Plotly in OLA's brand colors
 - **Deployed interactive** 6-page Streamlit dashboard with OLA brand 
